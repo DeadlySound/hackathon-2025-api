@@ -1,0 +1,17 @@
+<?xml version="1.1" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.9.xsd">
+
+    <property name="ENCRYPTOR_PROPERTY_FILE" value="conf/common.properties" global="true" context="dev,stage,master,live,standalone"/>
+    <property name="ENCRYPTOR_PROPERTY_FILE" value="conf/machines/beta.properties" global="true" context="beta"/>
+
+    <preConditions>
+        <dbms type="mariadb, h2"/>
+    </preConditions>
+
+    <include file="dbm/changelog-init.xml"/>
+<!--    <include file="dbm/changelog-set01.xml"/>-->
+
+</databaseChangeLog>
