@@ -29,7 +29,7 @@ public class HibernateConfig {
     public LocalSessionFactoryBean sessionFactory() {
         LocalSessionFactoryBean sessionFactory = new LocalSessionFactoryBean();
         sessionFactory.setDataSource(dataSource);
-        sessionFactory.setPackagesToScan("works.buddy.alternatives.model");
+        sessionFactory.setPackagesToScan("org.example");
         sessionFactory.setHibernateProperties(hibernateProperties());
         return sessionFactory;
     }
